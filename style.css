@@ -1,0 +1,121 @@
+/* FUENTE */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body, html {
+  margin: 0;
+  padding: 0;
+  height: auto;
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  background-image: url(Img/Fondo\ Hoja\ de\ Vida.avif);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.contenedor {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 40px 20px;
+  height: auto;
+  min-height: auto;
+  margin-bottom: 20px;
+  backdrop-filter: blur(2px);
+}
+
+/* COLUMNA IZQUIERDA */
+#elemento-izquierda {
+  width: 70%;
+  background-color: #F2F6FA;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.12);
+}
+
+/* COLUMNA DERECHA */
+#elemento-derecha {
+  width: 30%;
+  background-color: #253D5B;
+  padding: 30px;
+  border-radius: 20px;
+  color: white;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(0,0,0,0.25);
+}
+
+/* HEADER */
+header {
+  background-color: #253D5B;
+  padding: 15px;
+  text-align: center;
+  color: white;
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+/* FOTO */
+#foto-perfil {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  border: 4px solid white;
+  object-fit: cover;
+  margin-bottom: 20px;
+}
+
+/* INFORMACIÓN DE CONTACTO */
+.info-contacto {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 10px 0;
+}
+
+.vector {
+  width: 28px;
+  height: 28px;
+}
+
+/* TÍTULOS PRINCIPALES */
+h1 {
+  text-align: center;
+  font-size: 32px;
+  margin-top: 0;
+}
+
+/* TÍTULOS DE SECCIÓN */
+#sobre-mi h2, .seccion h2 {
+  position: relative;
+  padding-left: 15px;
+  color: #253D5B;
+}
+
+#sobre-mi h2::before, .seccion h2::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  width: 5px;
+  height: 100%;
+  background-color: #4A6572;
+  border-radius: 3px;
+}
+
+/* TEXTOS */
+#sobre-mi p, .seccion ul {
+  font-size: 15px;
+  color: #333;
+  line-height: 1.5;
+}
+
+/* LISTAS */
+.seccion ul {
+  padding-left: 20px;
+}
+
+.seccion li {
+  margin-bottom: 8px;
+}
